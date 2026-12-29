@@ -9,6 +9,12 @@ Project Overview
 
 This project focuses on cleaning, preprocessing, and exploring a messy customer dataset for an Amazon Prime Churn Prediction task. Using Python pandas, matplotlib, seaborn, and interactive power BI dashboard, the notebook identifies and resolves common real-world data quality issues—such as missing values, duplicate entries, inconsistent formatting, and unrealistic outliers—before exporting a clean, analysis-ready dataset.
 
+Churn: It means a customer stopping their subscription or ending their relationship with a service over a given period.
+
+1 (Churned): The customer canceled or did not renew their subscription.
+
+0 (Retained / Active): The customer stayed subscribed.
+
 Dataset Summary
 
 Raw File: messy_amazon_prime_churn_teaching.csv
