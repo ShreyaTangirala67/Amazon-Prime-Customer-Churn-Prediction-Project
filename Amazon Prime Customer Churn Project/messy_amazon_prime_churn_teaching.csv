@@ -1,0 +1,516 @@
+customer_id,age,tenure_months,monthly_fee,watch_hours_per_week,days_since_last_login,support_tickets_last_90d,payment_failed_last_90d,discount_used,avg_rating,plan_type,device_type,region,payment_method,churn
+AP100489,29.0,46,$15.01,3.2,,2,1,0,2.7,Monthly,Mobile,East,Credit Card,1
+AP100429,24.0,58,$15.19,20.5,87.0,1,0,1,4.9,Monthly, Mobile,West,Debit Card,0
+AP100082,65.0,28,16.66,16.1,66.0,1,0,0,,Monthly,Mobile,West,PayPal,0
+AP100120,58.0,34,14.08,0.3,74.0,1,0,1,4.5,Monthly,Mobile,South,Debit Card,0
+AP100221,19.0,44,$16.01,20.8,24.0,0,0,1,1.4,Monthly,TV,North,Debit Card,0
+AP100147,31.0,21,13.38,20.6,63.0,0,0,1,4.0,Monthly,MOBILE,East,Debit Card,0
+AP100032,59.0,32 months,$14.54,4.0,46.0,0,0,1,4.5,Monthly,Desktop,East,Credit Card,0
+AP100385,66.0,37,15.99,18.8,48.0,0,0,0,3.6,Monthly ,Mobile,West,Debit Card,1
+AP100200,23.0,57,8.89,9.5,36.0,1,0,0,2.8,ANNUAL,Desktop,West,PayPal,0
+AP100481,34.0,52,,4.9,8.0,1,1,0,3.6,Monthly,desktop,West,Debit Card,0
+AP100295,18.0,53,10.54,8.3,42.0,1,1,0,3.1,Annual,TV ,Central,Credit Card,0
+AP100261,20.0,24,12.37,15.9,14.0,0,0,1,2.8,Annual,Mobile,Central,Credit Card,0
+AP100433,18.0,46 months,14.84,13.4,15.0,0,0,1,1.6,Monthly,Mobile,South,Debit Card,0
+AP100474,69.0,16,11.28,8.0,73.0,1,0,0,1.5,Annual,Mobile,South,PayPal,0
+AP100459,50.0,23,15.27,23.9,10.0,2,0,0,1.7,Monthly,desktop,South,UPI,1
+AP100457,60.0,37,11.03,3.1,68.0,0,0,0,2.2,Annual, TV,West,UPI,0
+AP100355,62.0,32 months,14.82,16.5,87.0,1,0,0,4.5,Monthly,TV,North,UPI,0
+AP100466,23.0,16,11.32,27.7,36.0,0,0,0,2.5,Annual,Mobile,West,UPI,0
+AP100115,52.0,35,15.55,24.3,35.0,1,0,0,3.9,Monthly,Mobile,Central,UPI,0
+AP100403,41.0,12,15.88,21.1,54.0,0,0,0,4.5,Monthly,TV,South,Credit Card,1
+AP100013,53.0,56,14.69,5.0,81.0,1,0,0,3.7,Monthly,Mobile,North,Debit Card,0
+AP100274,57.0,15,14.63,26.3,25.0,0,0,1,4.3,Monthly,TV,Central,Debit Card,0
+AP100308,37.0,23,15.04,2.0,85.0,0,0,1,3.7,Monthly,Desktop,North,UPI,1
+AP100485,54.0,42,11.66,29.6,72.0,0,0,1,1.5,annual,Desktop,East,PayPal,0
+AP100336,50.0,12,$14.67,21.5,62.0,1,0,1,3.7,MONTHLY, Desktop,North,PayPal,0
+AP100497,57.0,15,15.18,22.9,41.0,3,0,1,4.5,monthly ,Mobile,Central,Debit Card,0
+AP100132,52.0,36 months,,11.2,50.0,0,0,0,1.5,Monthly,Desktop,Central,UPI,0
+AP100375,45.0,0,,0.5,0.0,0,0,0,1.7,Monthly,Mobile,South,Debit Card,0
+AP100259,33.0,59,$12.95,19.4,51.0,3,0,1,1.5,Monthly,Mobile,West,Debit Card,0
+AP100268,37.0,43,11.93,4.0,75.0,1,1,0,1.9,Annual,Mobile,North,Debit Card,0
+AP100278,18.0,59,14.05,19.5,19.0,2,1,1,2.8,Monthly, Desktop,Central,UPI,0
+AP100496,42.0,53,$14.52,9.3,84.0,1,0,0,3.1,Monthly, Mobile,Central,UPI,0
+AP100301,26.0,11,$12.58,27.9,30.0,3,1,1,4.3,Annual ,TABLET,North,Credit Card,0
+AP100146,43.0,24,$11.34,15.8,13.0,0,1,1,2.6,Annual,Mobile,Central,PayPal,0
+AP100025,50.0,15,15.85,2.9,48.0,0,0,0,2.4,Monthly,Tablet,South,UPI,0
+AP100484,43.0,42,14.82,29.4,24.0,0,0,0,3.6,Monthly,Mobile,East,UPI,0
+AP100313,28.0,27 months,15.61,19.5,20.0,1,1,1,2.3,Monthly,TV,South,UPI,0
+AP100246,55.0,49 months,14.92,13.9,54.0,2,0,0,2.2,Monthly ,Mobile,East,Debit Card,0
+AP100346,65.0,9,$15.16,13.8,42.0,0,0,0,2.8,Monthly,TV,North,PayPal,0
+AP100222,20.0,0 months,$11.79,29.6,16.0,1,1,0,1.4,Annual,TV,South,Credit Card,0
+AP100418,60.0,53,$13.73,14.8,66.0,1,0,0,2.2,Monthly,Mobile,West,UPI,0
+AP100051,67.0,4,10.61,15.3,86.0,1,0,0,4.1,Annual,Mobile ,West,UPI,0
+AP100258,23.0,56,11.24,17.3,87.0,1,0,1,3.3,Annual,TV ,Central,PayPal,0
+AP100427,41.0,29,15.66,7.0,33.0,4,0,0,2.8, Monthly,Desktop,Central,Debit Card,1
+AP100040,20.0,35,$11.65,26.8,35.0,1,0,0,5.0,Annual,Tablet,East,PayPal,0
+AP100089,33.0,49,10.67,8.6,41.0,0,2,1,4.0,Annual,TV,East,Debit Card,0
+AP100206,68.0,12,11.82,10.8,3.0,1,0,0,2.8,annual ,TV,North,Credit Card,0
+AP100239,43.0,9,,7.0,32.0,0,1,0,2.0,monthly,Mobile ,North,Debit Card,0
+AP100482,36.0,1,,20.8,39.0,0,0,0,3.2,monthly ,MOBILE,East,Credit Card,0
+AP100238,61.0,26,,1.5,28.0,1,0,1,1.6,MONTHLY,Mobile,Central,PayPal,0
+AP100479,47.0,33,14.16,25.0,80.0,0,0,0,3.1,Monthly,Tablet ,South,Credit Card,0
+AP100310,50.0,52 months,14.33,19.4,22.0,0,0,0,2.9,Annual,TABLET,Central,PayPal,0
+AP100003,32.0,21,15.84,8.7,66.0,0,0,1,4.6,Monthly,desktop,North,Debit Card,0
+AP100179,59.0,56,12.51,4.0,59.0,1,1,0,1.8, Annual,Desktop,South,Debit Card,1
+AP100248,22.0,57,11.26,27.8,67.0,1,0,0,3.9,annual,tv,South,Debit Card,0
+AP100292,69.0,0 months,$14.18,21.3,81.0,1,1,0,4.1,Monthly,Desktop,South,UPI,0
+AP100065,53.0,11,13.82,13.2,,1,0,1,3.4,annual ,mobile,North,PayPal,0
+AP100138,18.0,24,$16.02,29.0,67.0,5,0,0,2.3,monthly ,Tablet,Central,PayPal,0
+AP100436,33.0,36,15.79,8.8,53.0,0,1,1,1.9,Monthly,TV,North,Debit Card,0
+AP100303,52.0,31,16.39,20.9,50.0,3,1,0,4.9,Monthly,Desktop,North,Credit Card,0
+AP100113,25.0,20,11.86,17.3,30.0,0,0,1,2.8,annual,Tablet,West,Debit Card,0
+AP100468,,28,14.11,10.6,8.0,0,0,0,2.4,Monthly,Mobile,East,UPI,0
+AP100168,32.0,4 months,$15.56,2.7,72.0,2,0,0,3.7,Monthly ,TV ,South,Debit Card,1
+AP100101,18.0,40,12.17,15.5,21.0,0,0,0,4.6,Annual,TV,Central,Debit Card,0
+AP100372,66.0,33,14.09,1.7,60.0,1,0,0,1.2,Monthly ,TV,West,UPI,0
+AP100213,41.0,1,14.18,9.9,38.0,1,0,0,1.2,Monthly,Mobile,Central,PayPal,1
+AP100405,,0,,1.7,31.0,1,1,0,1.8,Annual,Mobile,South,UPI,1
+AP100340,,17,14.25,19.7,37.0,1,0,0,4.5,Monthly ,Desktop,East,Debit Card,0
+AP100460,25.0,14,,4.2,1.0,1,0,0,4.5,Monthly,Desktop,South,PayPal,0
+AP100337,31.0,45,14.75,8.0,24.0,0,0,0,1.6,Monthly,TV,West,UPI,0
+AP100451,39.0,14 months,$9.75,20.3,28.0,2,0,0,3.8,Annual,Mobile,North,UPI,0
+AP100193,18.0,42,15.35,11.0,71.0,1,0,1,1.2,Monthly,TV,South,Debit Card,0
+AP100060,25.0,27,15.92,30.0,2.0,1,0,1,2.7,Monthly,desktop,North,UPI,0
+AP100416,50.0,33,17.2,5.3,64.0,1,0,0,3.7,Monthly,Desktop,East,Debit Card,0
+AP100314,66.0,35 months,$11.35,29.5,89.0,0,2,0,,annual,Mobile,South,PayPal,0
+AP100118,59.0,8,14.19,15.1,65.0,0,1,0,2.7, Monthly,Tablet,Central,PayPal,0
+AP100369,36.0,48 months,13.54,5.6,,1,0,0,3.3,Monthly,Mobile,North,Credit Card,0
+AP100425,67.0,43,12.36,4.4,50.0,0,1,0,4.8,Annual,Mobile,South,PayPal,0
+AP100109,41.0,28,$13.62,13.0,23.0,1,0,0,2.8, Monthly,Mobile,North,Debit Card,0
+AP100347,29.0,55,12.38,2.3,58.0,0,0,0,3.0,annual ,Desktop,Central,Debit Card,0
+AP100449,42.0,17,11.04,13.6,18.0,2,0,0,1.4,Annual, Mobile,,Debit Card,0
+AP100361,38.0,48,14.33,1.5,25.0,0,1,0,4.9,Monthly,TV ,South,UPI,0
+AP100090,62.0,34 months,14.68,16.1,40.0,2,0,0,1.3,Monthly,Mobile,Central,Credit Card,0
+AP100155,30.0,18,15.11,14.7,49.0,1,0,1,3.0,Monthly,Mobile,Central,Credit Card,1
+AP100263,53.0,32,14.18,19.2,7.0,2,0,0,2.7,Monthly,Desktop,East,UPI,0
+AP100306,33.0,37,15.29,29.2,39.0,0,1,0,4.7,monthly,Mobile,South,PayPal,0
+AP100030,66.0,38,11.71,0.7,72.0,0,0,0,2.5,Annual,tv,North,Debit Card,0
+AP100022,55.0,51 months,12.21,21.3,89.0,0,0,0,1.1,Annual,Tablet,Central,PayPal,0
+AP100305,65.0,7,$14.70,300.0,77.0,1,0,0,4.6,Monthly,Mobile,South,UPI,0
+AP100031,44.0,35,$14.49,23.2,25.0,4,2,0,2.3,monthly,Mobile,North,Credit Card,1
+AP100237,19.0,38,14.17,15.6,14.0,2,0,1,2.6,monthly,mobile,Central,UPI,0
+AP100326,35.0,53 months,14.46,19.2,46.0,2,0,0,1.5,Monthly,Tablet,East,PayPal,0
+AP100052,26.0,44,11.79,13.6,77.0,2,0,0,2.6,Annual,Mobile,East,Debit Card,0
+AP100490,18.0,56,15.78,23.4,28.0,0,0,0,3.1,monthly ,Mobile,Central,PayPal,0
+AP100164,54.0,57,14.9,7.2,,0,0,0,4.8,Monthly,Tablet,,PayPal,0
+AP100216,66.0,36,$15.65,9.1,,1,0,1,2.5,Monthly,Tablet,Central,PayPal,0
+AP100162,21.0,51,11.87,17.3,12.0,4,0,0,3.7,Annual,desktop,South,PayPal,1
+AP100365,64.0,24,11.33,16.4,70.0,1,0,0,4.2,Annual,MOBILE,South,UPI,1
+AP100056,45.0,15,13.34,17.4,13.0,0,0,1,3.0, Annual,TV,East,Debit Card,0
+AP100470,47.0,9,15.3,16.1,43.0,1,0,0,5.0,Monthly,Tablet ,West,PayPal,0
+AP100002,46.0,4 months,14.1,15.4,24.0,1,0,1,2.3,monthly,TV,East,Credit Card,0
+AP100058,24.0,1,$16.36,8.4,55.0,0,1,0,1.6,Monthly,Mobile ,East,PayPal,0
+AP100371,52.0,32,$14.55,5.5,62.0,0,1,0,4.8,Monthly,tv,South,Debit Card,0
+AP100240,49.0,25 months,11.65,14.8,26.0,0,0,0,3.4,annual,TV ,East,UPI,0
+AP100267,36.0,57 months,14.06,16.4,67.0,2,1,0,4.0,Monthly,TV,Central,UPI,0
+AP100499,18.0,3,11.78,28.2,37.0,0,0,0,4.9,Annual,TV,North,PayPal,0
+AP100074,35.0,11,14.43,17.1,,1,1,0,4.7,MONTHLY,tablet,East,Debit Card,0
+AP100330,52.0,52,17.58,29.2,73.0,0,0,0,2.7,Monthly,Mobile,South,PayPal,0
+AP100476,30.0,19,11.82,13.7,58.0,0,0,0,4.1,Annual,mobile,Central,PayPal,0
+AP100421,46.0,49,,4.3,58.0,0,1,0,2.7,Monthly,mobile,Central,Credit Card,0
+AP100277,57.0,10,15.86,3.2,68.0,1,1,1,4.3,Monthly,Tablet,South,PayPal,1
+AP100080,31.0,42,13.64,4.8,67.0,1,1,1,3.9, Annual,Mobile,North,Credit Card,0
+AP100242,49.0,38,,5.5,28.0,1,0,0,4.1,Monthly,Tablet,East,PayPal,0
+AP100026,29.0,25,14.6,21.6,77.0,0,0,0,2.7,Monthly,TV,,Debit Card,0
+AP100202,44.0,16 months,$11.44,15.2,82.0,1,2,1,5.0,ANNUAL,TV,East,PayPal,0
+AP100212,49.0,57 months,15.24,12.3,71.0,2,0,0,2.5,Monthly,MOBILE,East,Debit Card,0
+AP100281,42.0,34,,18.8,37.0,2,0,0,4.1,Monthly,Tv,Central,PayPal,0
+AP100353,55.0,54 months,11.57,26.3,51.0,2,0,0,4.3,Annual,DESKTOP,North,Credit Card,0
+AP100364,45.0,25,13.2,10.3,48.0,3,0,0,4.0,Annual,TV,Central,Credit Card,0
+AP100145,22.0,47,11.25,9.6,89.0,0,0,0,3.7,Annual,TV,South,Credit Card,0
+AP100420,56.0,58,16.01,6.4,86.0,2,0,0,4.2,monthly,TV,West,Debit Card,0
+AP100108,25.0,10,14.83,10.4,61.0,1,0,0,2.4,Monthly,Mobile,South,PayPal,1
+AP100050,31.0,55,16.35,28.9,27.0,2,0,1,1.1,monthly, TV,Central,Credit Card,0
+AP100435,63.0,14 months,14.86,29.5,36.0,0,0,0,3.5,Monthly,MOBILE,South,UPI,0
+AP100300,49.0,10,15.18,8.4,71.0,0,0,0,4.0,Monthly,Tablet ,,PayPal,0
+AP100014,57.0,28,$12.69,10.0,41.0,1,1,0,3.8,Annual,Mobile,East,PayPal,0
+AP100464,56.0,41,$15.00,2.9,19.0,2,0,0,,Annual,Mobile,West,PayPal,0
+AP100390,69.0,52,15.86,10.6,18.0,0,1,0,3.8, Monthly, TV,Central,Credit Card,0
+AP100114,,56 months,17.21,300.0,39.0,1,1,0,2.6,Monthly,TV,Central,Credit Card,0
+AP100243,21.0,2,9.9,15.1,37.0,1,0,0,4.4,Annual, Desktop,Central,Debit Card,0
+AP100059,61.0,48 months,11.67,12.1,6.0,0,1,0,4.1,Annual,Desktop,West,Credit Card,0
+AP100173,49.0,58,$13.81,6.3,23.0,2,0,0,4.5,Monthly,Mobile,North,PayPal,0
+AP100098,46.0,25 months,$13.53,6.8,69.0,2,1,0,2.1,MONTHLY,TV,South,UPI,0
+AP100159,66.0,27,11.36,29.2,9.0,1,0,0,3.0,Annual,Mobile,East,UPI,0
+AP100249,69.0,19,$14.68,26.0,85.0,0,2,1,2.5,Monthly,Mobile,West,UPI,0
+AP100041,,33,$11.82,13.0,0.0,0,0,0,2.2,annual ,Desktop,South,Debit Card,0
+AP100270,24.0,31,,23.9,1.0,1,0,1,4.3,Monthly,Mobile,West,Credit Card,0
+AP100204,54.0,6,16.99,25.7,25.0,1,0,0,4.8,monthly,Mobile,West,UPI,0
+AP100217,-5.0,37,13.73,24.3,37.0,1,0,1,4.3,Monthly,Mobile,East,Debit Card,0
+AP100079,53.0,9,$12.00,2.7,24.0,4,0,0,4.0, Annual,TV,Central,PayPal,0
+AP100028,,47,11.48,5.5,44.0,1,1,0,3.4,Annual,DESKTOP,South,Credit Card,0
+AP100344,,24,13.2,26.7,33.0,3,0,1,3.5,Annual,Desktop,East,Debit Card,0
+AP100363,50.0,20,$14.02,13.1,84.0,0,0,0,3.2,Monthly,tv,Central,UPI,0
+AP100256,50.0,12,$17.14,19.3,30.0,2,0,1,4.0,MONTHLY,Desktop,East,PayPal,0
+AP100465,21.0,50,$12.62,5.0,4.0,0,0,0,2.1,Annual ,TV,South,Credit Card,0
+AP100057,64.0,54 months,,8.5,58.0,0,0,0,3.1,Annual,mobile,North,Debit Card,1
+AP100426,42.0,4,14.07,19.4,7.0,1,1,0,1.3,Monthly,TV,South,UPI,0
+AP100062,52.0,26,$16.72,17.4,17.0,1,1,1,4.1,Monthly,DESKTOP,East,UPI,0
+AP100387,48.0,52,15.36,22.3,29.0,0,1,0,4.0,Monthly,mobile,Central,Credit Card,0
+AP100111,68.0,35,$14.82,14.5,8.0,0,0,0,1.1,Monthly,TV,North,Debit Card,0
+AP100084,25.0,11 months,12.66,7.7,85.0,1,0,0,1.0,Annual,DESKTOP,South,Debit Card,0
+AP100236,36.0,53,8.71,19.0,63.0,0,1,0,2.4,Annual,Mobile,Central,Debit Card,0
+AP100271,69.0,44,16.15,4.9,26.0,1,0,0,,Monthly,Mobile,North,Credit Card,0
+AP100342,24.0,4,15.44,17.9,6.0,1,0,0,2.5,Monthly,TV,North,Credit Card,0
+AP100227,66.0,24,15.26,4.7,38.0,2,1,0,3.1,MONTHLY,Desktop,East,Debit Card,0
+AP100129,40.0,23,12.37,26.0,74.0,1,0,1,1.5,Monthly, Mobile,North,UPI,0
+AP100165,40.0,46,16.55,20.4,83.0,1,0,0,4.1,Monthly,Mobile,West,Credit Card,0
+AP100096,62.0,25,13.54,14.9,55.0,3,0,1,3.5, Monthly,Mobile,Central,PayPal,0
+AP100488,26.0,50,$11.43,24.0,25.0,1,1,0,3.8,Annual,Mobile,Central,UPI,0
+AP100296,65.0,2,15.24,19.2,75.0,0,0,1,3.9,Monthly,Mobile,South,Credit Card,0
+AP100479,47.0,33,14.16,25.0,80.0,0,0,0,3.1,Monthly,Tablet ,South,Credit Card,0
+AP100141,64.0,29,14.2,10.4,19.0,2,0,0,,Monthly ,Mobile,South,Debit Card,0
+AP100463,22.0,54,,5.9,11.0,1,0,0,,Annual,Mobile,North,Debit Card,0
+AP100187,47.0,30 months,13.58,8.7,0.0,0,1,0,1.1,Annual,Mobile,South,Credit Card,0
+AP100368,65.0,26,$13.61,17.5,48.0,3,0,1,1.2,Monthly,Tablet,Central,Credit Card,0
+AP100220,56.0,47,12.25,21.8,14.0,1,2,1,3.5,annual ,Desktop,South,PayPal,0
+AP100228,19.0,44,13.35,22.6,50.0,2,0,0,2.4,Annual,TV,North,Credit Card,0
+AP100322,42.0,36 months,13.62,1.7,54.0,2,0,1,1.1,Monthly,Tablet,South,PayPal,0
+AP100395,20.0,16,12.87,28.9,65.0,0,1,1,2.0,Annual,TV,North,Debit Card,1
+AP100359,44.0,31,$13.30,24.6,62.0,0,0,1,1.2,Monthly,Desktop,Central,Credit Card,0
+AP100081,48.0,43,14.4,28.8,9.0,1,0,1,4.3,Monthly,Tv,West,Debit Card,0
+AP100354,55.0,55 months,$12.74,7.3,69.0,2,0,0,2.4,Annual,Mobile,West,Credit Card,0
+AP100321,65.0,27,$11.16,13.8,53.0,2,0,0,1.1,Annual,Mobile ,East,PayPal,0
+AP100066,67.0,49,14.26,15.3,,2,0,1,2.6,Monthly,TV,South,Credit Card,0
+AP100434,25.0,22,$12.51,12.2,67.0,2,1,1,1.8,Annual,Desktop,North,Debit Card,0
+AP100414,34.0,25 months,13.6,5.0,6.0,3,0,0,2.7,Monthly,Mobile ,North,Credit Card,0
+AP100188,28.0,57,$15.40,7.2,39.0,0,0,0,2.6,Monthly, Mobile,South,Debit Card,0
+AP100334,50.0,47,$15.86,20.5,40.0,3,1,0,3.6,MONTHLY,Mobile ,South,Debit Card,0
+AP100053,43.0,3 months,14.38,8.4,87.0,0,1,0,4.5,Monthly,Desktop,East,PayPal,0
+AP100171,53.0,24,15.76,17.9,74.0,0,0,1,1.9,Monthly,TV,South,Credit Card,0
+AP100384,46.0,4 months,15.41,22.1,28.0,1,0,0,4.3,Monthly,Mobile,East,PayPal,0
+AP100139,52.0,34,$13.55,28.7,18.0,0,2,0,4.0,Annual,Tablet,South,PayPal,0
+AP100273,50.0,20,15.29,4.4,35.0,4,0,1,3.6,Monthly ,Mobile,North,Debit Card,1
+AP100284,48.0,56,13.28,1.5,22.0,0,0,0,1.9,Monthly,TV,South,UPI,0
+AP100066,67.0,49,14.26,15.3,,2,0,1,2.6,Monthly,TV,South,Credit Card,0
+AP100438,29.0,13,14.66,10.6,13.0,3,1,1,4.3,MONTHLY,TV,West,Credit Card,0
+AP100031,44.0,35,$14.49,23.2,25.0,4,2,0,2.3,monthly,Mobile,North,Credit Card,1
+AP100294,19.0,53,14.16,22.1,59.0,1,1,1,1.8,Monthly,TV,North,Debit Card,0
+AP100232,54.0,59 months,15.04,10.0,6.0,0,0,0,1.8,Monthly,Mobile,South,Debit Card,0
+AP100099,32.0,33,$16.30,16.3,32.0,1,1,1,1.9,Monthly,DESKTOP,West,Credit Card,1
+AP100283,40.0,19,11.79,3.4,71.0,1,1,0,1.6,Annual,Mobile,East,UPI,1
+AP100148,56.0,12,10.72,8.2,37.0,1,1,0,1.8,Annual,TV,North,PayPal,0
+AP100015,41.0,13,13.77,28.2,60.0,4,0,1,1.8,Monthly,TV,South,Credit Card,1
+AP100163,-5.0,18,15.58,29.5,39.0,1,0,1,4.1,Monthly,TV,North,UPI,0
+AP100289,,13 months,15.14,28.3,89.0,3,0,0,4.3,Monthly,Mobile,,Debit Card,0
+AP100046,56.0,18,13.77,26.8,55.0,1,1,1,2.3,Annual,TV,East,Debit Card,1
+AP100086,40.0,45,13.63,20.8,7.0,1,1,1,2.8,Monthly,TV,East,Debit Card,0
+AP100037,68.0,9,$15.09,23.5,60.0,2,1,1,2.6,monthly,TV,East,Credit Card,1
+AP100422,59.0,11,$15.48,22.8,71.0,2,0,0,1.7,monthly,Tv,North,PayPal,1
+AP100370,21.0,12,12.37,5.6,85.0,0,0,0,2.8,Annual,Desktop,South,UPI,0
+AP100424,52.0,53,13.52,27.4,66.0,3,0,0,1.2,Annual,TV,North,UPI,0
+AP100445,49.0,33,9.16,19.7,32.0,1,1,1,,Annual, TV,South,Credit Card,0
+AP100293,66.0,52 months,14.53,3.4,88.0,2,0,1,2.7,Monthly,Tablet ,South,PayPal,0
+AP100172,30.0,51 months,15.12,22.2,14.0,1,0,1,3.9, Monthly,Desktop,Central,Debit Card,0
+AP100073,46.0,36,16.03,10.0,89.0,3,0,0,2.6,Monthly,Desktop,Central,PayPal,1
+AP100280,45.0,35,11.96,24.8,73.0,1,0,0,4.1,Annual,Mobile,South,PayPal,0
+AP100104,26.0,57,16.74,11.1,69.0,1,0,1,2.4,Monthly, Mobile,Central,Debit Card,0
+AP100357,25.0,0,15.24,300.0,,2,1,0,4.7,Monthly,Mobile,North,Credit Card,1
+AP100253,28.0,38,14.6,24.2,73.0,0,0,1,4.4,Monthly,TV ,East,Debit Card,0
+AP100016,20.0,27,13.62,10.3,21.0,1,1,0,3.6,Annual,Desktop,West,UPI,0
+AP100446,,37,$14.44,27.2,22.0,1,0,0,1.3,Monthly,Mobile ,West,PayPal,0
+AP100091,35.0,22,$16.19,16.0,5.0,0,1,1,4.5,Monthly, TV,North,PayPal,0
+AP100088,38.0,50 months,$12.63,29.9,82.0,1,0,1,2.0,Annual,Desktop,West,Credit Card,1
+AP100386,63.0,2,$15.88,17.4,44.0,2,0,1,1.3,Monthly,Mobile,North,PayPal,0
+AP100140,54.0,40,,7.4,83.0,0,0,0,3.3,annual,Desktop,North,PayPal,0
+AP100194,44.0,10 months,$12.01,11.7,10.0,1,0,0,2.9,Annual,tv,East,Debit Card,0
+AP100205,50.0,45 months,$17.02,25.3,,1,0,0,1.2,Monthly,TV,East,Debit Card,0
+AP100102,42.0,6,,29.7,20.0,0,0,0,1.3,Monthly,Desktop,South,Debit Card,0
+AP100264,36.0,37,16.57,2.4,4.0,1,0,0,3.2,Monthly,Desktop,South,Credit Card,0
+AP100174,24.0,20,16.86,25.2,37.0,2,0,1,3.9,Monthly,Mobile ,Central,UPI,0
+AP100170,46.0,11,11.53,1.9,8.0,1,0,0,4.5,annual,TV,Central,Credit Card,0
+AP100388,,22,15.09,20.3,15.0,0,0,0,1.4,monthly,Desktop,East,UPI,0
+AP100157,49.0,8,$15.95,5.8,4.0,1,0,0,2.8,Monthly,MOBILE,East,PayPal,0
+AP100070,23.0,32,10.74,9.1,56.0,1,0,0,2.1,Annual,TV ,East,UPI,0
+AP100133,61.0,11,15.19,2.8,44.0,2,0,0,1.8,monthly,Desktop,West,Debit Card,0
+AP100454,59.0,33,17.03,9.1,1.0,0,0,1,2.9,monthly ,Mobile,West,PayPal,0
+AP100249,69.0,19,$14.68,26.0,85.0,0,2,1,2.5,Monthly,Mobile,West,UPI,0
+AP100378,63.0,54,$16.32,24.6,50.0,0,0,1,3.7,Monthly,Desktop,North,Debit Card,0
+AP100362,47.0,10,$14.74,25.3,27.0,0,0,0,1.3,monthly ,TV,East,Debit Card,0
+AP100245,34.0,12,15.41,7.7,26.0,0,1,0,4.0,Monthly,TV,,Credit Card,1
+AP100469,69.0,3,12.59,19.7,52.0,2,1,1,3.2,monthly,Mobile,East,UPI,0
+AP100431,62.0,16,14.92,22.6,31.0,1,0,1,1.5,monthly ,Mobile,East,Debit Card,0
+AP100352,47.0,4,15.19,25.2,70.0,2,1,0,,Monthly,Mobile,South,PayPal,0
+AP100244,28.0,44,10.48,9.7,56.0,0,1,0,3.2,Annual,Mobile,Central,Credit Card,0
+AP100018,19.0,46,14.75,14.6,69.0,1,0,1,1.2,Monthly,Desktop,East,Debit Card,0
+AP100177,45.0,22 months,14.72,13.8,68.0,4,0,0,2.9,Monthly ,Tv,South,Credit Card,0
+AP100409,19.0,33 months,$15.18,19.2,33.0,1,0,0,3.5,Monthly,mobile,North,PayPal,0
+AP100020,61.0,29,14.3,26.7,4.0,1,0,0,1.1,Monthly,Mobile,North,Debit Card,0
+AP100055,37.0,23,$15.00,4.3,25.0,0,0,0,4.3,Monthly ,Mobile,Central,Debit Card,0
+AP100319,37.0,49,15.26,24.8,0.0,0,0,0,1.3,Monthly,TV,North,Debit Card,0
+AP100461,61.0,59,15.96,3.9,66.0,2,0,1,2.8,Monthly,Mobile,North,Credit Card,0
+AP100367,22.0,58,12.37,22.7,83.0,2,1,0,1.8,Annual,Desktop,South,UPI,0
+AP100034,33.0,36,14.74,18.2,55.0,4,0,0,3.0,Monthly,Tablet,East,Debit Card,0
+AP100181,23.0,44,$14.10,2.2,77.0,0,0,0,2.1,Annual ,Mobile,South,Debit Card,0
+AP100184,61.0,57,$12.02,18.6,33.0,1,0,0,4.3,Annual , TV,West,Credit Card,0
+AP100150,26.0,18,11.7,1.5,10.0,1,0,1,3.2,annual ,Mobile,North,Debit Card,0
+AP100207,,39,14.16,20.6,88.0,2,0,1,1.3,monthly , Mobile,North,Debit Card,0
+AP100351,63.0,44,15.49,12.6,24.0,0,1,1,3.0,Monthly,Desktop,North,Debit Card,0
+AP100094,43.0,7,14.39,29.3,63.0,2,0,0,4.2,monthly ,TV,West,UPI,0
+AP100376,47.0,20,14.09,1.5,12.0,1,2,1,2.8,monthly,Mobile,North,PayPal,1
+AP100302,58.0,9,14.83,0.7,8.0,0,0,0,3.8,Monthly,Desktop,North,Credit Card,0
+AP100097,58.0,9,$14.93,18.1,58.0,1,0,0,2.5,Monthly, Desktop,North,UPI,0
+AP100235,18.0,43 months,11.66,17.1,41.0,0,1,1,3.6,Annual,TV,West,Debit Card,0
+AP100404,67.0,3,15.96,25.0,2.0,1,0,0,1.5,Monthly,Mobile,North,Credit Card,0
+AP100441,32.0,50,11.58,27.5,81.0,2,1,0,2.2,ANNUAL,Mobile,West,PayPal,0
+AP100154,59.0,40,$14.51,9.5,5.0,0,0,0,3.8,monthly ,TV,West,Debit Card,0
+AP100122,24.0,34,14.3,15.3,78.0,2,0,0,4.2,MONTHLY, TV,East,PayPal,0
+AP100338,38.0,34 months,12.57,9.5,89.0,2,0,0,3.3,Annual,TV,South,Credit Card,0
+AP100078,27.0,39,,28.5,83.0,1,0,0,4.8,Annual ,DESKTOP,Central,PayPal,0
+AP100061,64.0,31 months,12.22,1.6,22.0,0,0,0,3.0, Annual,Desktop,East,UPI,0
+AP100475,33.0,59,12.51,1.2,29.0,3,1,0,,Annual,Tablet,West,Debit Card,0
+AP100125,29.0,17 months,$10.83,17.1,61.0,0,0,0,2.4, Annual,Tablet,South,Debit Card,0
+AP100318,57.0,59 months,$14.71,10.9,56.0,0,0,0,1.1,Monthly,TV,North,Credit Card,0
+AP100316,53.0,7,11.31,13.2,53.0,2,0,0,4.4,Annual,Mobile,Central,PayPal,0
+AP100495,65.0,10,$14.93,13.1,17.0,0,0,1,3.9,Monthly,MOBILE,South,Debit Card,0
+AP100430,53.0,56 months,$12.47,17.8,77.0,1,0,1,1.7,Annual,Mobile,North,UPI,0
+AP100450,,29,15.43,28.4,35.0,0,0,0,4.3,monthly,Desktop,West,UPI,0
+AP100417,26.0,53,$13.19,7.1,,2,0,1,4.6,Annual,Mobile,West,Credit Card,0
+AP100024,38.0,11 months,$15.00,1.5,33.0,1,0,1,4.6,MONTHLY,desktop,South,PayPal,0
+AP100328,35.0,8,12.03,15.8,52.0,2,1,1,1.0,Annual,TV,North,PayPal,0
+AP100439,68.0,1,$15.82,16.9,54.0,0,0,1,2.5,monthly ,Mobile ,East,UPI,0
+AP100322,42.0,36 months,13.62,1.7,54.0,2,0,1,1.1,Monthly,Tablet,South,PayPal,0
+AP100126,51.0,48,,25.9,56.0,3,0,0,2.7,annual,Tv,West,Credit Card,0
+AP100423,43.0,0,$11.53,15.0,53.0,0,0,0,2.9,Annual,Mobile,North,UPI,0
+AP100327,63.0,16,12.14,9.3,72.0,1,0,0,3.0,Annual,Mobile,West,Credit Card,0
+AP100178,19.0,15,15.19,6.5,61.0,1,0,0,,Monthly ,Mobile,North,Debit Card,0
+AP100443,51.0,37,11.3,26.9,73.0,0,0,0,1.7,Annual,DESKTOP,South,UPI,0
+AP100380,52.0,27 months,15.1,10.5,82.0,1,0,1,3.6,Monthly ,Tablet ,West,PayPal,1
+AP100223,66.0,21,$10.96,6.8,65.0,1,0,0,1.2,Annual,Tablet,South,PayPal,0
+AP100358,44.0,17,13.98,27.3,28.0,1,0,0,3.5,Monthly ,Tablet,North,PayPal,0
+AP100093,41.0,25,14.59,5.1,25.0,1,0,1,1.9,monthly ,desktop,,Debit Card,0
+AP100069,19.0,32 months,$13.14,2.6,,0,0,1,1.8,ANNUAL,Mobile,North,Debit Card,0
+AP100036,64.0,57,$15.02,0.8,47.0,1,0,0,4.1,Monthly ,Mobile,West,UPI,0
+AP100160,69.0,13,11.59,12.3,43.0,1,1,0,1.5,Annual ,Mobile,North,Credit Card,0
+AP100011,28.0,36 months,,14.1,20.0,1,0,1,1.9,Monthly,TV,East,Debit Card,0
+AP100144,18.0,19,$14.32,13.3,0.0,0,1,1,4.5,Monthly,Tablet ,West,Debit Card,0
+AP100360,51.0,46,11.98,22.8,21.0,1,0,0,3.6,Annual,TV,South,PayPal,0
+AP100127,50.0,38,$15.39,4.2,65.0,2,0,0,3.9,Monthly,Mobile,Central,Credit Card,0
+AP100447,39.0,49,$16.30,5.1,84.0,1,0,0,4.9,monthly,mobile,North,PayPal,0
+AP100009,40.0,15 months,12.86,8.9,,1,0,1,2.8,Annual,Mobile,East,Credit Card,0
+AP100381,58.0,16,15.85,300.0,61.0,1,1,0,4.8,Monthly,Mobile,,PayPal,0
+AP100176,39.0,52,$15.03,25.3,48.0,1,1,0,4.0,Monthly,Mobile ,Central,Debit Card,0
+AP100231,40.0,5,15.73,14.2,66.0,0,0,0,1.1,monthly ,Mobile ,East,UPI,0
+AP100210,32.0,49,$15.38,21.0,17.0,1,0,1,3.8,Monthly,TABLET,North,UPI,0
+AP100128,65.0,31 months,,17.1,78.0,0,0,1,4.5,Monthly,desktop,South,Debit Card,0
+AP100143,20.0,48,$16.12,29.0,46.0,1,0,0,4.0,Monthly,Tv,East,Debit Card,0
+AP100241,23.0,18 months,16.16,9.3,35.0,2,0,0,2.7,Monthly,Desktop,North,PayPal,0
+AP100007,56.0,11,15.71,5.8,49.0,1,0,0,4.3,Monthly, TV,East,PayPal,0
+AP100298,,22,$11.79,29.9,4.0,2,0,0,,Annual,TV,East,Credit Card,0
+AP100254,65.0,0,,23.0,37.0,3,1,1,4.5,Monthly,Mobile,North,PayPal,0
+AP100377,46.0,47,12.29,17.2,86.0,1,0,0,2.8, Annual,DESKTOP,North,UPI,0
+AP100341,25.0,50,$14.58,1.2,1.0,2,0,0,2.5, Monthly,Mobile,South,Debit Card,0
+AP100008,36.0,25,14.03,3.9,60.0,2,0,1,,Monthly,DESKTOP,North,Credit Card,0
+AP100156,68.0,11,13.49,9.6,9.0,0,0,1,4.7, Monthly,Mobile,South,PayPal,0
+AP100027,39.0,25,$15.31,8.5,89.0,0,0,1,1.9,Monthly,Mobile,North,Debit Card,0
+AP100266,20.0,5 months,$12.65,8.8,46.0,1,0,1,3.5,Annual,Desktop,South,Credit Card,0
+AP100064,34.0,23,13.83,4.6,14.0,2,0,0,1.8,Monthly,Desktop,Central,UPI,0
+AP100255,33.0,2,11.85,3.4,12.0,4,0,1,3.9,Annual,Mobile,North,PayPal,0
+AP100324,42.0,35,12.42,14.1,14.0,0,0,0,3.8,Monthly,Tablet,West,Credit Card,0
+AP100153,,11,11.48,10.6,32.0,1,1,0,4.8,Annual,Desktop,West,UPI,0
+AP100048,21.0,31 months,$11.22,18.5,13.0,1,1,0,4.7,Annual,MOBILE,Central,PayPal,0
+AP100208,61.0,41,12.57,9.4,41.0,1,0,1,3.9,Annual,Mobile,,UPI,0
+AP100287,52.0,40,16.27,7.8,45.0,1,0,0,2.7,Monthly,Mobile ,Central,PayPal,0
+AP100001,,38,11.88,29.2,,1,0,1,4.0,Annual,Desktop,West,UPI,0
+AP100269,49.0,44 months,14.65,20.7,,1,0,0,3.1,Monthly,TV,Central,PayPal,0
+AP100265,43.0,52,11.73,13.1,28.0,0,0,0,3.1,Annual,Mobile,South,Credit Card,0
+AP100333,53.0,27,14.5,10.7,25.0,1,1,0,1.3,Monthly,TV,West,PayPal,0
+AP100340,,17,14.25,19.7,37.0,1,0,0,4.5,Monthly ,Desktop,East,Debit Card,0
+AP100095,42.0,28,$16.94,25.6,58.0,2,0,1,4.1,Monthly,Tablet,North,PayPal,0
+AP100472,52.0,16 months,13.36,20.5,23.0,2,0,0,1.8,Monthly,Mobile ,West,PayPal,0
+AP100304,36.0,15,11.18,21.8,28.0,1,0,0,4.3,ANNUAL,TV,East,UPI,0
+AP100090,62.0,34 months,14.68,16.1,40.0,2,0,0,1.3,Monthly,Mobile,Central,Credit Card,0
+AP100116,50.0,9,13.92,7.1,23.0,1,0,0,2.5,Monthly,mobile,Central,Debit Card,0
+AP100045,26.0,57,$14.98,26.6,,2,0,0,4.2,Monthly,Tablet,West,Credit Card,0
+AP100161,49.0,30,13.23,13.3,1.0,2,0,0,4.1,Annual,Tablet,West,UPI,0
+AP100498,62.0,7,13.4,28.1,40.0,2,1,0,2.6,Monthly ,Mobile,Central,Credit Card,1
+AP100117,22.0,36,12.11,6.7,5.0,0,0,0,3.0,ANNUAL,Mobile,East,Debit Card,0
+AP100288,24.0,48,14.61,11.6,11.0,1,0,1,4.6,Monthly,Mobile ,East,Credit Card,0
+AP100077,51.0,32,17.26,24.3,12.0,0,1,0,4.1,Monthly,Mobile ,West,PayPal,0
+AP100401,57.0,50 months,14.74,18.5,7.0,2,0,0,2.5,Monthly,Tablet,Central,Debit Card,0
+AP100063,31.0,19,10.51,2.5,37.0,0,0,1,3.4,Annual,TV ,South,Credit Card,0
+AP100458,54.0,32,$15.13,12.7,19.0,1,0,0,1.0,Monthly,Desktop,West,Debit Card,0
+AP100396,35.0,20,11.92,18.9,37.0,2,0,0,3.8,Annual,Mobile,,UPI,0
+AP100230,45.0,35,12.01,8.2,5.0,1,0,0,4.0,Annual,desktop,South,Credit Card,0
+AP100297,29.0,15 months,$16.59,10.2,67.0,1,1,0,2.7,Monthly,TV,East,UPI,0
+AP100186,37.0,13 months,14.9,3.8,34.0,2,1,0,2.9,Monthly,mobile,South,PayPal,0
+AP100119,56.0,23,14.74,7.8,83.0,1,0,0,4.0,Monthly,TV,South,UPI,0
+AP100199,56.0,9,$14.37,2.0,84.0,0,1,0,4.9,Monthly,Tv,East,Credit Card,0
+AP100350,,58,14.57,7.3,23.0,1,0,0,,Monthly ,Mobile,Central,Debit Card,0
+AP100121,45.0,48,14.1,19.4,3.0,2,0,0,3.1,annual ,MOBILE,North,PayPal,0
+AP100478,59.0,4,14.01,17.1,80.0,2,0,0,1.1,Monthly,TV,West,Debit Card,0
+AP100442,45.0,38,16.02,8.0,6.0,1,0,1,4.9,Monthly,desktop,Central,UPI,0
+AP100307,20.0,11,15.38,29.3,40.0,2,0,0,4.2,monthly ,TV,East,Credit Card,0
+AP100471,64.0,55,13.77,20.3,85.0,0,0,0,3.7,ANNUAL,Mobile,South,PayPal,0
+AP100158,56.0,6,13.28,9.3,22.0,1,0,1,4.9,Annual,TV,East,Debit Card,0
+AP100085,31.0,30,14.42,13.5,33.0,2,1,0,4.7,Monthly,TV,South,PayPal,0
+AP100225,66.0,16,$14.15,18.3,,1,0,0,2.7,Monthly,DESKTOP,North,Debit Card,0
+AP100262,37.0,55 months,14.13,1.0,28.0,3,0,0,4.8,monthly ,Desktop,West,PayPal,0
+AP100331,33.0,19,16.13,10.8,51.0,1,0,1,2.6,monthly, TV,South,Credit Card,0
+AP100410,44.0,27,15.38,9.4,86.0,2,2,0,,Monthly,Mobile,West,Debit Card,1
+AP100076,61.0,0,10.82,0.2,16.0,1,0,0,3.1,Annual, Mobile,East,PayPal,0
+AP100397,42.0,13,$11.13,5.5,50.0,0,0,1,3.4,ANNUAL,TV,South,Credit Card,0
+AP100382,54.0,4,14.57,8.2,31.0,1,1,1,4.5,Monthly,Mobile,East,Credit Card,1
+AP100087,57.0,1 months,12.4,22.0,39.0,1,1,1,3.2, Annual,Mobile ,South,Debit Card,0
+AP100305,65.0,7,$14.70,300.0,77.0,1,0,0,4.6,Monthly,Mobile,South,UPI,0
+AP100182,45.0,52,$14.20,6.0,74.0,1,1,1,3.1, Monthly,TV,South,PayPal,0
+AP100105,41.0,52,14.6,23.2,3.0,1,1,0,3.1,Monthly,TV,Central,Credit Card,0
+AP100408,40.0,31,14.81,8.6,82.0,0,0,1,3.4, Monthly,Mobile,West,UPI,1
+AP100049,42.0,0,12.54,27.8,89.0,2,0,0,4.4,annual,DESKTOP,North,Debit Card,0
+AP100389,50.0,36,$14.09,6.2,39.0,0,0,0,3.4,Monthly,MOBILE,West,Credit Card,0
+AP100005,25.0,54 months,14.75,25.7,26.0,0,0,0,4.2,Monthly,desktop,North,Debit Card,0
+AP100017,39.0,4,10.38,29.6,20.0,1,0,1,4.3,Annual , Mobile,West,UPI,0
+AP100234,,18,16.07,26.7,71.0,0,0,0,2.5,Monthly,Mobile,North,UPI,0
+AP100412,19.0,7 months,11.7,1.0,31.0,1,1,0,1.5,Annual,Mobile,East,PayPal,0
+AP100406,64.0,48,14.62,22.4,9.0,0,0,1,1.9,Monthly,TV,East,Credit Card,0
+AP100106,,49,11.76,5.1,74.0,3,0,0,4.2,Annual,TV,North,PayPal,0
+AP100134,57.0,48,$13.73,13.7,43.0,3,0,0,2.2,Monthly,Mobile,East,PayPal,0
+AP100413,43.0,38 months,14.4,17.4,49.0,0,0,0,2.4,MONTHLY,TV,East,PayPal,0
+AP100226,,6,14.59,27.5,50.0,0,0,1,3.2,Monthly,Mobile,East,Debit Card,0
+AP100214,58.0,4,16.17,20.8,13.0,1,0,0,2.4,Monthly , TV,East,Credit Card,0
+AP100190,42.0,34,15.12,12.3,21.0,1,0,0,1.1,Monthly,mobile,West,PayPal,0
+AP100452,66.0,26 months,$14.48,9.0,59.0,1,2,0,3.5,Monthly, Mobile,Central,UPI,0
+AP100320,52.0,27,$10.94,21.0,62.0,2,1,1,2.2,annual,TV,,Credit Card,0
+AP100282,,18,15.67,2.3,5.0,0,0,0,4.0,Monthly,mobile,West,PayPal,0
+AP100029,42.0,20,11.14,1.2,26.0,0,0,0,3.4,Annual,TV,,Debit Card,0
+AP100169,60.0,34 months,,20.3,16.0,2,0,1,2.6,Annual,Mobile,North,UPI,0
+AP100180,,38,12.96,28.6,49.0,2,0,1,1.5,Monthly,MOBILE,East,Debit Card,0
+AP100100,62.0,50,14.98,20.8,52.0,0,0,0,2.3,Monthly,mobile,North,Credit Card,0
+AP100197,58.0,11 months,11.34,24.0,29.0,1,0,1,4.4,Annual,Mobile,South,Credit Card,0
+AP100209,41.0,8,14.62,1.8,88.0,0,0,0,3.4,Monthly,DESKTOP,East,Debit Card,0
+AP100135,39.0,54,12.72,11.8,4.0,2,1,0,1.7,Annual,Tablet,North,PayPal,0
+AP100483,45.0,12,13.22,20.2,65.0,1,0,1,3.7,Annual ,Mobile,Central,Debit Card,0
+AP100440,40.0,10 months,15.21,7.6,47.0,1,0,0,2.4,Monthly,Desktop,West,Credit Card,0
+AP100198,20.0,8,12.76,7.2,34.0,1,0,0,3.2,Annual,Desktop,North,UPI,0
+AP100373,34.0,40,15.59,17.6,48.0,3,0,0,3.7,Monthly, Mobile,Central,Debit Card,1
+AP100166,56.0,15,12.48,21.5,64.0,1,1,0,3.4,Annual,TV,,Credit Card,0
+AP100394,50.0,18,$15.64,25.8,46.0,1,0,1,3.5, Monthly,DESKTOP,South,UPI,0
+AP100136,44.0,12,$15.92,26.0,69.0,0,0,1,2.0,Monthly,TV,Central,Credit Card,0
+AP100285,47.0,17 months,,7.7,46.0,1,0,0,2.9,Monthly,TV,North,UPI,0
+AP100335,21.0,28,10.31,19.9,34.0,1,0,0,3.9,Annual,Mobile,Central,PayPal,0
+AP100131,150.0,31,12.95,21.5,25.0,0,2,0,3.3,Annual,tablet,,Credit Card,0
+AP100039,69.0,4 months,11.69,22.9,25.0,0,0,0,,Annual ,TV,,UPI,0
+AP100215,69.0,28 months,$11.40,23.0,,0,1,1,4.7,annual ,mobile,West,PayPal,0
+AP100043,24.0,30,12.13,14.3,51.0,1,0,0,2.7,Annual, Mobile,,Debit Card,0
+AP100054,19.0,15,12.13,28.8,1.0,1,0,1,3.6,Annual,Mobile,East,Credit Card,0
+AP100487,40.0,10 months,,7.3,3.0,0,0,0,1.5,Monthly,Mobile,East,PayPal,0
+AP100299,54.0,56,11.11,7.9,36.0,0,0,0,1.4,Annual,TV,Central,Credit Card,0
+AP100467,62.0,4,14.77,24.6,37.0,2,1,0,1.8,monthly ,Mobile,West,Credit Card,1
+AP100304,36.0,15,11.18,21.8,28.0,1,0,0,4.3,ANNUAL,TV,East,UPI,0
+AP100035,,22,14.33,12.9,62.0,1,0,0,, Monthly,Mobile,South,UPI,0
+AP100315,25.0,25,12.05,27.4,35.0,0,0,0,4.6,Annual,Mobile,West,PayPal,0
+AP100399,48.0,45,$13.98,24.4,3.0,2,1,0,4.9,monthly,TV,North,Debit Card,0
+AP100309,41.0,27,13.71,24.7,10.0,0,0,0,1.0,Monthly,Mobile,North,UPI,0
+AP100276,35.0,20 months,,14.0,26.0,1,1,1,,Annual,Desktop,East,Debit Card,0
+AP100124,25.0,35 months,$14.67,29.0,50.0,0,1,0,3.2,monthly,Mobile,South,PayPal,0
+AP100142,31.0,16 months,15.89,26.9,,2,0,1,2.7,Monthly,Tablet,North,UPI,0
+AP100110,28.0,55,$12.27,23.5,54.0,2,0,0,2.7,Annual,Desktop,Central,UPI,0
+AP100323,52.0,40,,12.8,39.0,0,1,1,4.7,MONTHLY,Mobile,East,Debit Card,0
+AP100332,58.0,12,14.54,14.3,56.0,2,0,0,2.6,Monthly,Mobile,South,Debit Card,0
+AP100393,40.0,9,$15.35,20.3,77.0,0,0,1,,Monthly,Mobile,West,UPI,0
+AP100473,57.0,9,15.05,18.9,80.0,3,0,0,1.2,monthly, TV,East,Debit Card,1
+AP100107,61.0,44,17.63,11.5,61.0,0,0,0,4.5,Monthly,Mobile,East,Debit Card,0
+AP100455,23.0,51,$15.28,2.8,0.0,3,0,0,4.1,MONTHLY,TV,South,PayPal,0
+AP100012,41.0,21 months,15.27,6.8,4.0,0,1,0,3.2,Monthly,Mobile,North,PayPal,0
+AP100272,58.0,46,13.6,3.1,35.0,2,0,0,2.1,MONTHLY,Desktop,West,Credit Card,0
+AP100047,35.0,57,11.53,10.1,85.0,2,0,0,4.5,Annual,tv,North,Credit Card,0
+AP100203,26.0,37,15.37,23.3,77.0,0,0,1,1.9,Monthly,TV,East,Debit Card,0
+AP100477,,23,13.63,26.7,86.0,3,0,0,4.8,Monthly,TV,,UPI,1
+AP100119,56.0,23,14.74,7.8,83.0,1,0,0,4.0,Monthly,TV,South,UPI,0
+AP100021,47.0,45,14.15,13.8,11.0,0,1,1,2.4,Monthly,desktop,Central,Debit Card,0
+AP100402,63.0,44,17.14,23.4,28.0,0,0,1,4.2,Monthly,Mobile,East,PayPal,0
+AP100083,32.0,12,14.58,0.4,17.0,3,0,0,,Monthly ,TV,South,Credit Card,1
+AP100130,41.0,22 months,13.76,17.5,7.0,1,1,1,3.5,Monthly,Tablet,North,PayPal,0
+AP100456,32.0,56 months,14.06,4.3,46.0,0,0,0,2.2,Monthly,desktop,Central,UPI,0
+AP100493,51.0,15 months,12.48,18.9,74.0,1,0,1,4.3,Annual,TV ,East,PayPal,0
+AP100329,150.0,32,,2.0,8.0,1,0,0,4.8,Monthly,Mobile,East,Credit Card,0
+AP100229,19.0,3,15.02,17.0,69.0,1,0,1,3.7,Monthly ,MOBILE,,UPI,0
+AP100310,50.0,52 months,14.33,19.4,22.0,0,0,0,2.9,Annual,TABLET,Central,PayPal,0
+AP100286,59.0,46,13.0,4.1,89.0,2,1,0,2.1,Annual,Tablet,West,PayPal,1
+AP100123,26.0,47,12.68,13.4,5.0,2,0,1,2.2,annual,TV,North,Credit Card,0
+AP100033,45.0,29,,14.0,85.0,3,0,1,2.5,Monthly,Mobile,South,UPI,0
+AP100485,54.0,42,11.66,29.6,72.0,0,0,1,1.5,annual,Desktop,East,PayPal,0
+AP100004,,28,11.86,14.1,66.0,0,1,0,1.3,Annual,TV,West,Credit Card,0
+AP100411,59.0,30,14.99,28.7,54.0,1,0,0,4.1,Monthly,Mobile,North,PayPal,0
+AP100019,41.0,48,12.42,5.4,0.0,3,0,0,4.6,Annual,Desktop,South,UPI,0
+AP100219,29.0,7,11.02,13.4,62.0,2,0,0,2.5,Annual,TV,South,Credit Card,0
+AP100379,23.0,5 months,13.13,9.8,55.0,0,0,0,4.6,monthly,TV,Central,PayPal,0
+AP100168,32.0,4 months,$15.56,2.7,72.0,2,0,0,3.7,Monthly ,TV ,South,Debit Card,1
+AP100419,,2,15.78,27.4,87.0,0,1,1,3.2,monthly ,Mobile,Central,PayPal,0
+AP100356,68.0,53,14.3,5.8,32.0,1,1,1,1.4,Monthly, Mobile,West,PayPal,0
+AP100149,44.0,58 months,13.74,22.1,36.0,0,2,0,2.3,Monthly,Desktop,South,Debit Card,0
+AP100224,54.0,51,$15.49,19.9,77.0,0,1,1,3.3,Monthly,Mobile,North,Credit Card,0
+AP100247,41.0,27 months,13.44,4.0,32.0,0,0,0,2.7,Annual,Mobile,Central,PayPal,0
+AP100453,,50,16.13,5.6,81.0,1,1,0,1.6,Monthly,Mobile,South,UPI,0
+AP100151,32.0,48,12.26,1.5,76.0,2,0,0,3.3,Annual,TV,North,Credit Card,0
+AP100492,64.0,54,15.03,11.5,36.0,1,0,0,4.6,Monthly,TV,Central,UPI,0
+AP100317,55.0,57,,1.2,86.0,1,0,1,2.6,Monthly,Desktop,West,UPI,0
+AP100291,65.0,30 months,16.48,25.0,61.0,0,1,1,4.4,Monthly, Desktop,Central,PayPal,0
+AP100233,49.0,30,15.63,17.4,50.0,1,0,1,3.9,Monthly,TV ,Central,PayPal,0
+AP100010,28.0,50,13.44,23.4,18.0,0,0,0,5.0,Annual ,Desktop,West,UPI,0
+AP100279,28.0,36 months,$16.15,26.0,10.0,2,0,0,4.9,Monthly,MOBILE,North,UPI,0
+AP100071,59.0,50,12.01,29.0,16.0,2,0,1,3.9,Annual,Mobile ,North,PayPal,0
+AP100252,39.0,40,13.1,23.3,4.0,0,1,0,3.4,Monthly,TV,South,Debit Card,0
+AP100092,64.0,16 months,,12.2,51.0,0,1,0,4.3,Annual,Mobile,South,Debit Card,0
+AP100491,18.0,22 months,$12.12,27.3,,0,0,1,4.6,Annual ,Tablet,East,PayPal,0
+AP100349,39.0,49,14.36,24.6,53.0,0,1,1,2.8,monthly,Mobile,North,UPI,0
+AP100415,57.0,57,$13.27,21.4,7.0,0,0,0,2.6,Annual ,Mobile,South,Debit Card,0
+AP100374,61.0,34,,25.2,70.0,1,0,0,1.1,Monthly,TV,Central,PayPal,0
+AP100400,20.0,0,$11.94,17.4,0.0,1,0,0,3.7,Annual,Mobile,South,Credit Card,0
+AP100192,50.0,28,13.91,6.5,63.0,1,0,0,1.8,Monthly,Mobile,West,UPI,0
+AP100257,26.0,27,13.82,25.0,,0,1,0,3.2,Annual,Mobile,West,UPI,0
+AP100494,49.0,30,15.66,12.9,69.0,1,0,0,3.0,Monthly,Desktop,East,UPI,0
+AP100339,65.0,5,12.6,3.8,74.0,0,0,0,3.3, Annual,Tv,North,Debit Card,0
+AP100067,57.0,34,11.32,7.8,27.0,0,2,0,2.9,ANNUAL,Tablet,West,Debit Card,0
+AP100195,69.0,17,12.55,29.3,13.0,2,1,0,1.7,annual ,TV,Central,Debit Card,0
+AP100343,20.0,46,11.19,26.1,81.0,0,1,0,3.5,Annual,Tablet,Central,UPI,0
+AP100137,52.0,22,$15.72,7.3,,2,0,0,2.1,monthly,Desktop,North,PayPal,0
+AP100260,46.0,48,$11.89,13.8,55.0,0,0,0,2.8,annual,TV,South,PayPal,0
+AP100038,61.0,53,13.8,0.3,80.0,1,0,0,3.1,Monthly,mobile,East,PayPal,1
+AP100462,61.0,29 months,15.07,19.3,86.0,0,0,0,,Monthly,desktop,Central,PayPal,0
+AP100201,25.0,43,12.12,8.0,4.0,2,2,0,3.1,Annual,Mobile,South,Credit Card,0
+AP100480,36.0,5,16.33,29.7,13.0,1,0,0,2.9,Monthly ,TV,West,Debit Card,0
+AP100290,43.0,14 months,,18.3,12.0,2,0,0,,Monthly,tablet,,Credit Card,0
+AP100448,68.0,33,9.92,29.0,18.0,0,0,0,,ANNUAL,TV,West,UPI,0
+AP100189,45.0,4,$14.03,6.4,63.0,1,0,0,3.6,Monthly,Mobile,North,UPI,0
+AP100251,23.0,7,11.47,3.2,9.0,2,0,0,1.7,annual ,tablet,West,UPI,0
+AP100112,34.0,24,,23.8,,0,0,0,2.2,monthly ,Desktop,Central,Debit Card,0
+AP100437,31.0,20,14.6,8.8,84.0,0,0,0,1.1,monthly,TV,Central,PayPal,0
+AP100183,45.0,41,$14.99,10.4,8.0,2,1,0,3.0,Monthly,Mobile,South,PayPal,0
+AP100152,32.0,35,15.42,11.6,2.0,1,0,1,,Monthly,Mobile,North,UPI,0
+AP100312,69.0,57,12.1,3.9,45.0,1,0,0,2.2,Annual, Mobile,South,Credit Card,0
+AP100325,46.0,26,11.68,27.9,,1,1,0,2.2,annual ,TV,North,PayPal,0
+AP100191,,22,$14.87,21.1,59.0,0,0,0,2.1,Monthly,Mobile,North,Credit Card,0
+AP100044,38.0,9,16.22,11.7,78.0,1,2,0,1.8,Monthly, Desktop,East,Debit Card,1
+AP100444,19.0,59 months,11.26,3.1,6.0,0,2,0,4.6,Annual, Desktop,East,Debit Card,0
+AP100275,56.0,53 months,,15.8,42.0,0,0,0,1.3,Monthly,Mobile,South,UPI,0
+AP100006,,2 months,12.22,9.1,31.0,1,0,0,4.4,ANNUAL,Tv,West,Credit Card,0
+AP100250,51.0,27,11.11,21.2,65.0,1,0,0,3.4,Annual,Mobile,North,Credit Card,0
+AP100311,41.0,7,$14.75,19.4,0.0,0,0,0,,Monthly,MOBILE,West,Debit Card,0
+AP100075,43.0,2,12.41,27.3,24.0,0,0,0,,annual , TV,West,Credit Card,0
+AP100000,56.0,15,12.12,1.6,3.0,0,0,0,3.0,Annual, Desktop,East,UPI,0
+AP100428,30.0,29,16.05,4.7,34.0,0,0,0,3.1,monthly ,TV,West,Debit Card,0
+AP100391,38.0,36 months,12.8,3.8,,3,1,0,1.3,Annual,Mobile,East,Credit Card,0
+AP100383,41.0,30 months,$13.86,0.8,29.0,0,0,0,3.3,Monthly,TV,West,UPI,0
+AP100432,37.0,47,13.86,9.3,45.0,2,0,0,1.0,Monthly ,Mobile,,Credit Card,0
+AP100068,21.0,59,11.11,9.5,73.0,1,0,0,1.1,Annual,Mobile,Central,PayPal,1
+AP100486,43.0,47,12.05,20.6,21.0,0,1,0,4.2,Annual, Mobile,West,Credit Card,0
+AP100167,62.0,52,12.54,18.2,62.0,0,0,0,4.4,annual,TV,South,Debit Card,0
+AP100392,49.0,9,13.85,3.9,0.0,1,1,0,1.9,Monthly,TV,South,Debit Card,0
+AP100218,69.0,18 months,,8.8,22.0,0,0,1,4.4,Annual,Mobile,North,Credit Card,0
+AP100042,68.0,51,$12.72,16.1,7.0,1,0,1,4.1,Annual, Mobile,Central,Credit Card,0
+AP100366,50.0,21,11.56,2.7,80.0,1,0,0,2.7,Annual , TV,Central,Debit Card,0
+AP100345,50.0,1,12.6,13.5,16.0,0,0,0,2.9,Annual,TV,Central,Credit Card,0
+AP100072,21.0,42,14.72,28.3,,3,0,1,1.0,Monthly,Mobile,East,Credit Card,0
+AP100023,19.0,4,15.07,29.5,45.0,1,1,1,1.3,monthly,Desktop,East,Debit Card,0
+AP100398,,8 months,11.49,3.2,62.0,1,1,1,3.0,Annual,Mobile,West,UPI,0
+AP100185,61.0,38,16.99,16.3,75.0,1,1,1,2.6,Monthly,TV,East,Debit Card,0
+AP100348,68.0,29,14.52,20.1,50.0,0,0,1,4.4,Monthly,TV,North,Debit Card,0
+AP100103,24.0,3,11.4,300.0,69.0,0,0,0,4.3,annual,Mobile,South,Debit Card,0
+AP100407,39.0,39,11.71,25.5,73.0,0,0,1,3.8,Annual,Tablet,North,Debit Card,0
+AP100211,-5.0,26,14.33,0.3,39.0,1,0,1,2.5,Monthly,MOBILE,West,UPI,0
+AP100067,57.0,34,11.32,7.8,27.0,0,2,0,2.9,ANNUAL,Tablet,West,Debit Card,0
+AP100047,35.0,57,11.53,10.1,85.0,2,0,0,4.5,Annual,tv,North,Credit Card,0
+AP100196,30.0,46 months,12.18,28.6,59.0,2,0,0,4.0,Annual,mobile,Central,PayPal,0
+AP100175,68.0,35,15.97,0.9,34.0,2,0,1,3.8, Monthly,Mobile,East,UPI,0
