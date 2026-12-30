@@ -4,6 +4,7 @@ Power BI Dashboard
 
 The cleaned dataset is designed to be loaded directly into Power BI Desktop for interactive churn analysis and executive reporting.
 
+<img width="1344" height="750" alt="image" src="https://github.com/user-attachments/assets/5535d0b3-db8c-4d7f-8ba7-261d5b448660" />
 
 Project Overview
 
